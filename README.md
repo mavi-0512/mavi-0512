@@ -6,4 +6,4 @@ That code is private, so this profile's activity graph shows when I contributed 
 
 **My personal projects, open-source work and history since 2014 are on my main account: [@Mavi05](https://github.com/Mavi05).**
 
-Portfolio: [behance.net/manishmavi](https://www.behance.net/manishmavi)
+Portfolio: [iammavi.com](https://iammavi.com)
